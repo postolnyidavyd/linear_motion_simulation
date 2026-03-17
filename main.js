@@ -474,7 +474,7 @@ window.addEventListener('resize', () => {
     renderer.setSize(canvasWrapper.clientWidth, canvasWrapper.clientHeight);
     camera.aspect = canvasWrapper.clientWidth / canvasWrapper.clientHeight;
     camera.updateProjectionMatrix();// Матриця проєкцій визначає як 3D сцена проєктується на 2D екран
-    // оновлюємо, щоб вона забезпечувала правильне відображення сцени на екрані.
+    // оновлюємо, щоб вона забезпечувала правильне відображення сцени на екрані
 });
-//
+
 
